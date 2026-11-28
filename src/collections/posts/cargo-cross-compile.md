@@ -61,3 +61,9 @@ cargo build --release --target aarch64-unknown-linux-musl
 ```
 
 Voila!
+
+## Bonus
+
+To enshrine this setting globally, just add the same to your `~/.cargo/config.toml` and then forget about it.
+
+So there you have it; rust cross-compiling, easy as pie. Cheers!
