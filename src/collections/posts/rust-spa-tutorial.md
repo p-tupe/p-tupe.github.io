@@ -420,7 +420,7 @@ fake.example.com {
 
 I've already got the whole DNS thingamajig set up to point this domain to my server's IP, and I'm not gonna go over it here.
 
-> The entire code is hosted at [github.com/p-tupe/garage-sale-tutorial](https://github.com/p-tupe/garage-sale-tutorial) if you need a looksie.
+> The entire code is hosted at [github.com/p-tupe/garage-sale-tutorial](https://github.com/p-tupe/garage-sale-tutorial/tree/21ccb8f73e2020746ef767e3fac056e6f1aa148d) if you need a looksie.
 
 Since we're working with a binary, let's throw together a quick service file via `sudo vi /etc/systemd/system/garage-sale.service`:
 
