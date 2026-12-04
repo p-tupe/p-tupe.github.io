@@ -388,6 +388,8 @@ So that all we had to do to embed things, marching onwards to deploying it.
 
 ## Deploying it
 
+> Update: better way to compile on [cross-compile guide for dummies](/posts/cargo-cross-compile/)
+
 I'm on MacOS and I'll be running the server from my Ubuntu Server. This is the arcane incantation I use to compile a binary for linux:
 
 ```bash
