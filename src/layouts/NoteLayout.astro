@@ -1,7 +1,6 @@
 ---
 import BaseLayout from "./BaseLayout.astro"
 import CommentBox from "../pages/components/CommentBox.astro"
-import timeAgo from "../utils/timeAgo"
 const { data } = Astro.props
 ---
 
@@ -10,7 +9,7 @@ const { data } = Astro.props
 <BaseLayout>
   <h1 style="text-align: center; margin-bottom: 0em;">{data.title}</h1>
   <p style="text-align: center; color: var(--subcontent-color);">
-    Last updated about {timeAgo(data.modified)}
+    Last updated on {new Date(data.modified).toDateString()}
   </p>
   <slot />
   <hr />
